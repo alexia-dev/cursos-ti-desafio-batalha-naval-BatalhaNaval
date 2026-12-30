@@ -1,0 +1,39 @@
+{
+  "name": "batalhanaval",
+  "version": "1.0.0",
+  "description": "Batalha Naval touch",
+  "author": "Kiyubi Technologies",
+  "private": true,
+  "type": "module",
+  "main": "electron.cjs",
+  "scripts": {
+    "test": "node test.js",
+    "build": "node build.mjs",
+    "desktop": "electron ."
+  },
+  "dependencies": {
+    "@capacitor/core": "7.4.4",
+    "@capacitor/android": "7.4.4"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.4.4",
+    "esbuild": "0.25.5",
+    "electron": "45.8.3",
+    "electron-builder": "26.0.12"
+  },
+  "build": {
+    "appId": "com.kiyubi.batalhanaval",
+    "productName": "Batalha Naval",
+    "files": [
+      "dist/**",
+      "electron.cjs",
+      "package.json"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
